@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Like</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Social Like</h1>
+    </header>
+
+    <div class="container">
+        <aside class="sidebar">
+            <div class="profile-card">
+                <div class="profile-avatar">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face" alt="Misato Avatar">
+                </div>
+                <h2 class="profile-name">Misato</h2>
+                <button class="profile-btn">Mi perfil</button>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <h2 class="section-title">Últimas publicaciones</h2>
+            
+            <div class="posts">
+                <article class="post">
+                    <div class="post-header">
+                        <h3 class="post-author">Rei</h3>
+                        <div class="post-likes">
+                            <span class="like-count">0 like(s)</span>
+                            <button class="like-btn">Like</button>
+                        </div>
+                    </div>
+                    <p class="post-content">
+                        Acabo de configurar este nuevo <a href="#" class="post-link">bot de Discord</a>, cuéntame que opinan ustedes.
+                    </p>
+                </article>
+
+                <article class="post">
+                    <div class="post-header">
+                        <h3 class="post-author">Asuka</h3>
+                        <div class="post-likes">
+                            <span class="like-count">0 like(s)</span>
+                            <button class="like-btn">Like</button>
+                        </div>
+                    </div>
+                    <p class="post-content">
+                        Acabo de leer este <a href="#" class="post-link">nuevo comic</a>. Denle un vistazo.
+                    </p>
+                </article>
+
+                <article class="post">
+                    <div class="post-header">
+                        <h3 class="post-author">Shinji</h3>
+                        <div class="post-likes">
+                            <span class="like-count">0 like(s)</span>
+                            <button class="like-btn">Like</button>
+                        </div>
+                    </div>
+                    <p class="post-content">
+                        No puedo dejar de escuchar este <a href="#" class="post-link">album</a>. ¿A quién más le gusta?
+                    </p>
+                </article>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
